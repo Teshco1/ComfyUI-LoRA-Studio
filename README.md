@@ -5,6 +5,7 @@
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ![Version](https://img.shields.io/badge/version-v0.4.1-orange)
+
 <p align="center">
 
 # 🌌 LoRA Studio
@@ -14,6 +15,7 @@
 <img src="assets/browser.gif" width="1000">
 
 </p>
+
 # 🎨 ComfyUI LoRA Studio
 🌌 LoRA Studio
 
