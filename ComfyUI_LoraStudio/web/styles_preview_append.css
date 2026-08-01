@@ -1,0 +1,74 @@
+
+
+/* v0.4.2 local preview */
+.lora-studio-preview-section {
+    margin-bottom: 14px;
+}
+
+.lora-studio-preview-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 7px;
+}
+
+.lora-studio-preview-toolbar .lora-studio-section-title {
+    margin-bottom: 0;
+}
+
+.lora-studio-preview-container {
+    display: grid;
+    place-items: center;
+    min-height: 180px;
+    max-height: 360px;
+    overflow: hidden;
+    background:
+        linear-gradient(135deg, #27292d, #17181a);
+    border: 1px solid #4b4e54;
+    border-radius: 9px;
+}
+
+.lora-studio-preview-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 360px;
+    object-fit: contain;
+    cursor: zoom-in;
+}
+
+.lora-studio-preview-empty {
+    display: grid;
+    gap: 5px;
+    padding: 30px 18px;
+    color: #93969c;
+    text-align: center;
+}
+
+.lora-studio-preview-empty small {
+    color: #777b82;
+}
+
+.lora-studio-preview-icon {
+    font-size: 38px;
+}
+
+.lora-studio-preview-fullscreen {
+    position: fixed;
+    inset: 0;
+    z-index: 110000;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.92);
+    cursor: zoom-out;
+}
+
+.lora-studio-preview-fullscreen img {
+    max-width: 96vw;
+    max-height: 94vh;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.8);
+}
