@@ -1,14 +1,37 @@
-┌─────────────────────────────────────┐
-│ Search______________________         │
-├──────────────┬──────────────────────┤
-│              │ Preview              │
-│  LoRA List   │ Trigger              │
-│              │ Rating               │
-│              │ Keywords             │
-│              │ Prompt Builder       │
-│              │                      │
-└──────────────┴──────────────────────┘
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+
+![ComfyUI](https://img.shields.io/badge/ComfyUI-Compatible-green)
+
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+![Version](https://img.shields.io/badge/version-v0.4.1-orange)
+<p align="center">
+
+# 🌌 LoRA Studio
+
+### A modern LoRA management experience for ComfyUI
+
+<img src="assets/browser.gif" width="1000">
+
+</p>
 # 🎨 ComfyUI LoRA Studio
+🌌 LoRA Studio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🖼 Browser
+
+⭐ Rating
+
+🏷 Keywords
+
+📝 Notes
+
+🔍 Search
+
+⚡ Prompt Builder
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 > A modern LoRA management toolkit for ComfyUI.
 
@@ -154,7 +177,9 @@ Feel free to open an Issue or Discussion.
 
 Built for creators who work with hundreds of LoRAs every day..
 
-If you enjoy this project,
-consider giving it a ⭐ on GitHub.
+LoRA Studio is an open-source project created to make managing large LoRA libraries inside ComfyUI fast, enjoyable, and intuitive.
+
+If this project helps you, consider giving it a ⭐ on GitHub.
 
 It really helps the project grow.
+## ❤️ Credits
